@@ -1,0 +1,56 @@
+{
+  "url": "https://couponclimb.com/namecheap-coupon-code/",
+  "sitemapStatus": 200,
+  "sitemapCount": 1,
+  "pass": true,
+  "results": [
+    {
+      "mode": "mobile-light",
+      "status": 200,
+      "title": "Namecheap coupon code: signed-in cart test for Dec 30, 2026",
+      "description": "Namecheap coupon, promo, discount and promotion codes re-entered in a signed-in free account on 2026-12-30. NEWCOM648 cut the .com total $12.28 to $6.68, WRAPDOM to $12.08, and every one of these prices needed a login.",
+      "canonical": "https://couponclimb.com/namecheap-coupon-code/",
+      "h1": [
+        "Namecheap coupon code, promo code and discount code checks"
+      ],
+      "images": [],
+      "overflow": false,
+      "tables": 5,
+      "metrics": {
+        "LCP": 812,
+        "CLS": 0,
+        "INP": 48
+      },
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "mode": "desktop-light",
+      "status": 200,
+      "title": "Namecheap coupon code: signed-in cart test for Dec 30, 2026",
+      "description": "Namecheap coupon, promo, discount and promotion codes re-entered in a signed-in free account on 2026-12-30. NEWCOM648 cut the .com total $12.28 to $6.68, WRAPDOM to $12.08, and every one of these prices needed a login.",
+      "canonical": "https://couponclimb.com/namecheap-coupon-code/",
+      "h1": [
+        "Namecheap coupon code, promo code and discount code checks"
+      ],
+      "images": [],
+      "overflow": false,
+      "tables": 5,
+      "metrics": {
+        "LCP": 384,
+        "CLS": 0,
+        "INP": 8
+      },
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "color-contrast"
+        ]
+      }
+    }
+  ]
+}
