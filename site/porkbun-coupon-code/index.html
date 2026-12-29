@@ -20,14 +20,14 @@ gtag('js', new Date());
 gtag('config', 'G-ZBEDY30PW9');
 </script>
 </head>
-<body>
+<body class="page-porkbun">
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/">Coupon<span>Climb</span></a>
-    <nav>
+    <nav aria-label="Site navigation">
       <a href="/">All checks</a>
-      <a href="/#grammarly-student-discount">Grammarly student discount</a>
-      <a href="/#digitalocean-coupon-code">DigitalOcean coupon code</a>
+      <a href="/#grammarly-student-discount">Grammarly</a>
+      <a href="/#digitalocean-coupon-code">DigitalOcean</a>
     </nav>
   </div>
 </header>
@@ -36,18 +36,55 @@ gtag('config', 'G-ZBEDY30PW9');
 
   <section class="hero">
     <h1>Porkbun coupon code: what still changes the cart</h1>
-    <p class="lead">
-      Checked in a logged-out browser on <time datetime="2026-12-29">2026-12-29</time>. Porkbun runs no sitewide
-      discount code. The two codes Porkbun publishes itself each carry a condition — one is for transfers, the other
-      only works through Porkbun's own .app/.dev landing page — and 14 more codes that Porkbun does not publish on any
-      of its pages did take $1.00 off in the checkout on that date. Every figure on this page comes from our own cart
-      runs on 2026-12-29.
-    </p>
-    <p class="stamp">Nothing below is labeled live unless it changed or was confirmed in Porkbun's own cart on the date shown. Porkbun prints no expiry date for any of them, so this page prints none.</p>
+
+    <div class="hero-board" aria-label="Porkbun test summary">
+      <div class="board-head">
+        <h2 class="board-kicker">Porkbun cart ledger · <time datetime="2026-12-29">2026-12-29</time></h2>
+        <p class="board-note">Conditions, before/after prices, failures and sources remain in the dated tables below.</p>
+      </div>
+      <div class="metric-grid">
+        <article class="metric-card">
+          <span>Official conditional codes</span>
+          <strong>2</strong>
+          <p><code>EXODUS</code> for transfers and <code>APPDEV599</code> through the .app/.dev landing page.</p>
+        </article>
+        <article class="metric-card">
+          <span>Unpublished codes measured off</span>
+          <strong>14</strong>
+          <p>15 $1-off cart runs; <code>AWESOMENESS</code> was tested on .com and .support carts.</p>
+        </article>
+        <article class="metric-card">
+          <span>Baseline .com cart</span>
+          <strong>$11.81</strong>
+          <p>One-year test registration before a code. The .app landing-page baseline was $8.75.</p>
+        </article>
+      </div>
+      <div class="hero-actions">
+        <a class="button" href="#answer">See the answer table</a>
+        <a class="button secondary" href="#log">Open the full dated log</a>
+      </div>
+    </div>
+
+    <div class="hero-about">
+      <p class="lead">
+        Checked in a logged-out browser on <time datetime="2026-12-29">2026-12-29</time>. Porkbun runs no sitewide
+        discount code. The two codes Porkbun publishes itself each carry a condition — one is for transfers, the other
+        only works through Porkbun's own .app/.dev landing page — and 14 more codes that Porkbun does not publish on any
+        of its pages did take $1.00 off in the checkout on that date. Every figure on this page comes from our own cart
+        runs on 2026-12-29.
+      </p>
+      <p class="stamp">Nothing below is labeled live unless it changed or was confirmed in Porkbun's own cart on the date shown. Porkbun prints no expiry date for any of them, so this page prints none.</p>
+    </div>
   </section>
 
   <section id="answer" class="topic">
     <h2>The answer first</h2>
+    <ul class="status-legend" aria-label="Table status legend">
+      <li><span class="legend-dot pass"></span>Measured reduction</li>
+      <li><span class="legend-dot conditional"></span>Conditional or different cart scope</li>
+      <li><span class="legend-dot inactive"></span>No reduction / unavailable in this run</li>
+      <li><span class="legend-dot unverified"></span>Unverified or blocked</li>
+    </ul>
     <div class="table-wrap">
       <table>
         <caption>Codes Porkbun publishes, tested 2026-12-29</caption>
@@ -55,14 +92,14 @@ gtag('config', 'G-ZBEDY30PW9');
           <tr><th>Code</th><th>What it takes off</th><th>Porkbun's own wording</th><th>What happened in the cart</th></tr>
         </thead>
         <tbody>
-          <tr>
-            <td data-label="Code"><code>EXODUS</code></td>
+          <tr data-state="conditional">
+            <td data-label="Code"><code>EXODUS</code><span class="status-pill status-conditional">Conditional scope</span></td>
             <td data-label="What it takes off">$1 off each of your first 100 domain transfers</td>
             <td data-label="Porkbun's own wording">"save $1 on each of your first 100 domain transfers to Porkbun with the code EXODUS at checkout." — <a href="https://porkbun.com/blog/upcoming-price-increases/">Porkbun blog, "Upcoming price increases"</a></td>
             <td data-label="What happened in the cart">On a one-year .com registration: $11.81 → $11.81, no change. That fits Porkbun's wording: the code is for transfers. We did not run a transfer, so the $1-per-transfer figure is Porkbun's claim, not our measurement.</td>
           </tr>
-          <tr>
-            <td data-label="Code"><code>APPDEV599</code></td>
+          <tr data-state="pass">
+            <td data-label="Code"><code>APPDEV599</code><span class="status-pill status-pass">Conditional measured pass</span></td>
             <td data-label="What it takes off">.app and .dev at $5.99 for the first year (page display: "$14.93 $5.99 with coupon", ".dev $12.87 $5.99 with coupon")</td>
             <td data-label="Porkbun's own wording">"*Promo pricing for your new .app or .dev domain name is only available using this page." — <a href="https://porkbun.com/land/dot-app-domains-dot-dev-domains">Porkbun .app/.dev landing page</a></td>
             <td data-label="What happened in the cart">Opening that landing page, searching a .app name there and adding it to the cart gave a total of <strong>$5.99 USD</strong>. The same cart shows "est. renewal $14.93", so the discount is year one. Typing the same code into a cart started from Porkbun's home search changed nothing ($8.75 → $8.75) — with this code the page is the trigger, not the code box.</td>
@@ -90,21 +127,21 @@ gtag('config', 'G-ZBEDY30PW9');
           <tr><th>Code</th><th>Tested</th><th>Cart total before → after</th><th>Source of the result</th></tr>
         </thead>
         <tbody>
-          <tr><td data-label="Code"><code>AWESOMENESS</code></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$11.81 → $10.81 (.com, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
-          <tr><td data-label="Code"><code>AWESOMENESS</code></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$6.69 → $5.69 (.support, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
-          <tr><td data-label="Code"><code>PIGGYBFCM26</code></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$11.81 → $10.81 (.com, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
-          <tr><td data-label="Code"><code>JAYWALKERPICS26</code></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$11.81 → $10.81 (.com, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
-          <tr><td data-label="Code"><code>DNRATER25</code></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$11.81 → $10.81 (.com, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
-          <tr><td data-label="Code"><code>KASMI25</code></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$11.81 → $10.81 (.com, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
-          <tr><td data-label="Code"><code>MRKEHEL</code></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$11.81 → $10.81 (.com, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
-          <tr><td data-label="Code"><code>CPGAMING26</code></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$11.81 → $10.81 (.com, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
-          <tr><td data-label="Code"><code>PORKBUNFUN</code></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$11.81 → $10.81 (.com, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
-          <tr><td data-label="Code"><code>GENTECH24</code></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$11.81 → $10.81 (.com, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
-          <tr><td data-label="Code"><code>HOGWILD26</code></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$11.81 → $10.81 (.com, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
-          <tr><td data-label="Code"><code>WULFFDEN26</code></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$11.81 → $10.81 (.com, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
-          <tr><td data-label="Code"><code>BITSUNDBOLTS26</code></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$11.81 → $10.81 (.com, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
-          <tr><td data-label="Code"><code>EJAZ24</code></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$11.81 → $10.81 (.com, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
-          <tr><td data-label="Code"><code>PROTONBUN</code></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$11.81 → $10.81 (.com, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
+          <tr data-state="pass"><td data-label="Code"><code>AWESOMENESS</code><span class="status-pill status-pass">Measured reduction</span></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$11.81 → $10.81 (.com, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
+          <tr data-state="pass"><td data-label="Code"><code>AWESOMENESS</code><span class="status-pill status-pass">Measured reduction</span></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$6.69 → $5.69 (.support, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
+          <tr data-state="pass"><td data-label="Code"><code>PIGGYBFCM26</code><span class="status-pill status-pass">Measured reduction</span></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$11.81 → $10.81 (.com, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
+          <tr data-state="pass"><td data-label="Code"><code>JAYWALKERPICS26</code><span class="status-pill status-pass">Measured reduction</span></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$11.81 → $10.81 (.com, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
+          <tr data-state="pass"><td data-label="Code"><code>DNRATER25</code><span class="status-pill status-pass">Measured reduction</span></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$11.81 → $10.81 (.com, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
+          <tr data-state="pass"><td data-label="Code"><code>KASMI25</code><span class="status-pill status-pass">Measured reduction</span></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$11.81 → $10.81 (.com, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
+          <tr data-state="pass"><td data-label="Code"><code>MRKEHEL</code><span class="status-pill status-pass">Measured reduction</span></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$11.81 → $10.81 (.com, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
+          <tr data-state="pass"><td data-label="Code"><code>CPGAMING26</code><span class="status-pill status-pass">Measured reduction</span></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$11.81 → $10.81 (.com, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
+          <tr data-state="pass"><td data-label="Code"><code>PORKBUNFUN</code><span class="status-pill status-pass">Measured reduction</span></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$11.81 → $10.81 (.com, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
+          <tr data-state="pass"><td data-label="Code"><code>GENTECH24</code><span class="status-pill status-pass">Measured reduction</span></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$11.81 → $10.81 (.com, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
+          <tr data-state="pass"><td data-label="Code"><code>HOGWILD26</code><span class="status-pill status-pass">Measured reduction</span></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$11.81 → $10.81 (.com, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
+          <tr data-state="pass"><td data-label="Code"><code>WULFFDEN26</code><span class="status-pill status-pass">Measured reduction</span></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$11.81 → $10.81 (.com, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
+          <tr data-state="pass"><td data-label="Code"><code>BITSUNDBOLTS26</code><span class="status-pill status-pass">Measured reduction</span></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$11.81 → $10.81 (.com, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
+          <tr data-state="pass"><td data-label="Code"><code>EJAZ24</code><span class="status-pill status-pass">Measured reduction</span></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$11.81 → $10.81 (.com, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
+          <tr data-state="pass"><td data-label="Code"><code>PROTONBUN</code><span class="status-pill status-pass">Measured reduction</span></td><td data-label="Tested">2026-12-29</td><td data-label="Cart total before → after">$11.81 → $10.81 (.com, 1 year)</td><td data-label="Source of the result">Our checkout test</td></tr>
         </tbody>
       </table>
     </div>
@@ -125,20 +162,20 @@ gtag('config', 'G-ZBEDY30PW9');
           <tr><th>Code</th><th>Where we got it</th><th>Cart</th><th>Before</th><th>After</th><th>Result</th></tr>
         </thead>
         <tbody>
-          <tr>
-            <td data-label="Code"><code>EXODUS</code></td><td data-label="Where we got it">Porkbun blog</td><td data-label="Cart">.com, 1 year</td><td data-label="Before">$11.81</td><td data-label="After">$11.81</td><td data-label="Result">No change — transfer code</td>
+          <tr data-state="conditional">
+            <td data-label="Code"><code>EXODUS</code><span class="status-pill status-conditional">Conditional scope</span></td><td data-label="Where we got it">Porkbun blog</td><td data-label="Cart">.com, 1 year</td><td data-label="Before">$11.81</td><td data-label="After">$11.81</td><td data-label="Result">No change — transfer code</td>
           </tr>
-          <tr>
-            <td data-label="Code"><code>APPDEV599</code></td><td data-label="Where we got it">Porkbun landing page</td><td data-label="Cart">.app, 1 year, via that page</td><td data-label="Before">$8.75</td><td data-label="After">$5.99</td><td data-label="Result">Changed, −$2.76</td>
+          <tr data-state="pass">
+            <td data-label="Code"><code>APPDEV599</code><span class="status-pill status-pass">Conditional measured pass</span></td><td data-label="Where we got it">Porkbun landing page</td><td data-label="Cart">.app, 1 year, via that page</td><td data-label="Before">$8.75</td><td data-label="After">$5.99</td><td data-label="Result">Changed, −$2.76</td>
           </tr>
-          <tr>
-            <td data-label="Code"><code>APPDEV599</code></td><td data-label="Where we got it">Porkbun landing page</td><td data-label="Cart">.app, 1 year, typed in cart</td><td data-label="Before">$8.75</td><td data-label="After">$8.75</td><td data-label="Result">No change — needs the landing page</td>
+          <tr data-state="conditional">
+            <td data-label="Code"><code>APPDEV599</code><span class="status-pill status-conditional">Conditional scope</span></td><td data-label="Where we got it">Porkbun landing page</td><td data-label="Cart">.app, 1 year, typed in cart</td><td data-label="Before">$8.75</td><td data-label="After">$8.75</td><td data-label="Result">No change — needs the landing page</td>
           </tr>
-          <tr><td data-label="Code"><code>KASMITRANSFER</code></td><td data-label="Where we got it">Aggregator — no Porkbun page</td><td data-label="Cart">.com, 1 year</td><td data-label="Before">$11.81</td><td data-label="After">$11.81</td><td data-label="Result">No change — transfer-only by its name</td></tr>
-          <tr><td data-label="Code"><code>GETDOTSHOP26</code></td><td data-label="Where we got it">Aggregator — no Porkbun page</td><td data-label="Cart">.com, 1 year</td><td data-label="Before">$11.81</td><td data-label="After">$11.81</td><td data-label="Result">No change</td></tr>
-          <tr><td data-label="Code"><code>50OFFBUNMAIL</code></td><td data-label="Where we got it">Aggregator — no Porkbun page</td><td data-label="Cart">.com, 1 year</td><td data-label="Before">$11.81</td><td data-label="After">$11.81</td><td data-label="Result">No change</td></tr>
-          <tr><td data-label="Code"><code>OFFER20</code></td><td data-label="Where we got it">Aggregator — no Porkbun page</td><td data-label="Cart">.com, 1 year</td><td data-label="Before">$11.81</td><td data-label="After">$11.81</td><td data-label="Result">No change</td></tr>
-          <tr><td data-label="Code"><code>SABINEBUN26</code></td><td data-label="Where we got it">Aggregator — no Porkbun page</td><td data-label="Cart">.com, 1 year</td><td data-label="Before">—</td><td data-label="After">—</td><td data-label="Result">Not verified — the domain would not add to a cart in two attempts (add-to-cart button did not respond), so no cart was reached. Not cleared, not rejected.</td></tr>
+          <tr data-state="conditional"><td data-label="Code"><code>KASMITRANSFER</code><span class="status-pill status-conditional">Conditional scope</span></td><td data-label="Where we got it">Aggregator — no Porkbun page</td><td data-label="Cart">.com, 1 year</td><td data-label="Before">$11.81</td><td data-label="After">$11.81</td><td data-label="Result">No change — transfer-only by its name</td></tr>
+          <tr data-state="inactive"><td data-label="Code"><code>GETDOTSHOP26</code><span class="status-pill status-inactive">No cart reduction</span></td><td data-label="Where we got it">Aggregator — no Porkbun page</td><td data-label="Cart">.com, 1 year</td><td data-label="Before">$11.81</td><td data-label="After">$11.81</td><td data-label="Result">No change</td></tr>
+          <tr data-state="inactive"><td data-label="Code"><code>50OFFBUNMAIL</code><span class="status-pill status-inactive">No cart reduction</span></td><td data-label="Where we got it">Aggregator — no Porkbun page</td><td data-label="Cart">.com, 1 year</td><td data-label="Before">$11.81</td><td data-label="After">$11.81</td><td data-label="Result">No change</td></tr>
+          <tr data-state="inactive"><td data-label="Code"><code>OFFER20</code><span class="status-pill status-inactive">No cart reduction</span></td><td data-label="Where we got it">Aggregator — no Porkbun page</td><td data-label="Cart">.com, 1 year</td><td data-label="Before">$11.81</td><td data-label="After">$11.81</td><td data-label="Result">No change</td></tr>
+          <tr data-state="unverified"><td data-label="Code"><code>SABINEBUN26</code><span class="status-pill status-unverified">Unverified attempt</span></td><td data-label="Where we got it">Aggregator — no Porkbun page</td><td data-label="Cart">.com, 1 year</td><td data-label="Before">—</td><td data-label="After">—</td><td data-label="Result">Not verified — the domain would not add to a cart in two attempts (add-to-cart button did not respond), so no cart was reached. Not cleared, not rejected.</td></tr>
         </tbody>
       </table>
     </div>
@@ -161,15 +198,15 @@ gtag('config', 'G-ZBEDY30PW9');
           <tr><th>Code</th><th>Who</th><th>First year or renewal</th><th>Minimum</th><th>End date</th></tr>
         </thead>
         <tbody>
-          <tr>
-            <td data-label="Code"><code>EXODUS</code></td>
+          <tr data-state="conditional">
+            <td data-label="Code"><code>EXODUS</code><span class="status-pill status-conditional">Conditional scope</span></td>
             <td data-label="Who">Anyone transferring a domain in; capped at your first 100 transfers</td>
             <td data-label="First year or renewal">Transfer fee, $1 off each transfer</td>
             <td data-label="Minimum">None stated</td>
             <td data-label="End date">None stated on the blog page</td>
           </tr>
-          <tr>
-            <td data-label="Code"><code>APPDEV599</code></td>
+          <tr data-state="conditional">
+            <td data-label="Code"><code>APPDEV599</code><span class="status-pill status-conditional">Conditional scope</span></td>
             <td data-label="Who">New .app or .dev registrations only, and only through Porkbun's landing page</td>
             <td data-label="First year or renewal">First year; the cart lists renewal at $14.93</td>
             <td data-label="Minimum">None stated</td>
