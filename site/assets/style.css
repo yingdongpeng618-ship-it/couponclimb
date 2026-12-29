@@ -1,0 +1,64 @@
+:root{
+  --ink:#15181d;
+  --muted:#5b6472;
+  --line:#e2e6ec;
+  --bg:#fbfbfa;
+  --accent:#0f6b52;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+.wrap{width:min(880px,calc(100% - 40px));margin:0 auto}
+a{color:var(--accent)}
+.top{border-bottom:1px solid var(--line);background:#fff}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;padding:16px 0}
+.brand{font-weight:700;letter-spacing:-.02em;font-size:20px;text-decoration:none;color:var(--ink)}
+.brand span{color:var(--accent)}
+.top nav{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px}
+.top nav a{color:var(--muted);text-decoration:none}
+.top nav a:hover{color:var(--accent)}
+.hero{padding:56px 0 8px}
+h1{
+  font-size:clamp(26px,4.4vw,40px);
+  line-height:1.2;
+  letter-spacing:-.02em;
+  margin:0 0 20px;
+  font-weight:700;
+}
+.lead{margin:0 0 14px;font-size:17px;color:#2c333d;max-width:70ch}
+.stamp{margin:0;font-size:13px;color:var(--muted)}
+.topic{padding:34px 0;border-top:1px solid var(--line);scroll-margin-top:20px}
+.topic:first-of-type{border-top:0}
+h2{font-size:clamp(20px,2.6vw,26px);letter-spacing:-.01em;margin:0 0 12px}
+.topic p{margin:0 0 12px;color:#2c333d;max-width:72ch}
+.state{
+  font-size:14px;
+  color:var(--muted);
+  border-left:3px solid var(--accent);
+  padding:2px 0 2px 12px;
+  margin-top:18px !important;
+}
+code{
+  font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  background:#eef1ef;
+  border:1px solid #dfe4e1;
+  border-radius:4px;
+  padding:1px 5px;
+}
+.method{padding:34px 0 44px;border-top:1px solid var(--line)}
+.method ol{margin:0 0 16px;padding-left:22px;max-width:72ch}
+.method li{margin:0 0 8px}
+.fineprint{font-size:14px;color:var(--muted);max-width:72ch;margin:0}
+.foot{border-top:1px solid var(--line);background:#fff;padding:26px 0 40px}
+.foot p{margin:0 0 8px;font-size:12.5px;color:var(--muted);max-width:80ch}
+.foot a{font-size:12.5px}
+/* 404 */
+.notfound{padding:70px 0 90px}
+.notfound h1{margin-bottom:14px}
+.notfound p{color:#2c333d;max-width:60ch}
+.notfound ul{margin:18px 0 0;padding-left:20px}
