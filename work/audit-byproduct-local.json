@@ -1,0 +1,58 @@
+{
+  "url": "http://127.0.0.1:8788/namecheap-coupon-code-by-product/",
+  "canonical": "https://couponclimb.com/namecheap-coupon-code-by-product/",
+  "sitemapUrl": "http://127.0.0.1:8788/sitemap.xml",
+  "sitemapStatus": 200,
+  "sitemapCount": 1,
+  "pass": true,
+  "results": [
+    {
+      "mode": "mobile-light",
+      "status": 200,
+      "title": "Namecheap coupon code by product: WRAPDOM, WRAPPE, WRAPSSL (Dec 2026)",
+      "description": "Namecheap ran three separate December 2026 coupon codes: WRAPDOM for domain registrations and transfers, WRAPPE for Professional Business Email, WRAPSSL for SSL certificates. Here is which code fits which cart, with the vendor price tables read on 2026-12-30.",
+      "canonical": "https://couponclimb.com/namecheap-coupon-code-by-product/",
+      "h1": [
+        "Which Namecheap coupon code fits which cart: WRAPDOM, WRAPPE or WRAPSSL"
+      ],
+      "images": [],
+      "overflow": false,
+      "tables": 4,
+      "metrics": {
+        "LCP": 420,
+        "CLS": 0,
+        "INP": 8
+      },
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "mode": "desktop-light",
+      "status": 200,
+      "title": "Namecheap coupon code by product: WRAPDOM, WRAPPE, WRAPSSL (Dec 2026)",
+      "description": "Namecheap ran three separate December 2026 coupon codes: WRAPDOM for domain registrations and transfers, WRAPPE for Professional Business Email, WRAPSSL for SSL certificates. Here is which code fits which cart, with the vendor price tables read on 2026-12-30.",
+      "canonical": "https://couponclimb.com/namecheap-coupon-code-by-product/",
+      "h1": [
+        "Which Namecheap coupon code fits which cart: WRAPDOM, WRAPPE or WRAPSSL"
+      ],
+      "images": [],
+      "overflow": false,
+      "tables": 4,
+      "metrics": {
+        "LCP": 448,
+        "CLS": 0,
+        "INP": 8
+      },
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "color-contrast"
+        ]
+      }
+    }
+  ]
+}

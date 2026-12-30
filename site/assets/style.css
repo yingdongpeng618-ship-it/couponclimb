@@ -108,6 +108,8 @@ a:focus-visible,button:focus-visible{
   text-wrap:pretty;
 }
 .stamp{margin:0;font-size:13.5px;color:var(--muted)}
+.hero ul.lead{margin:0 0 14px;padding-left:22px;max-width:74ch}
+.hero ul.lead li{margin:0 0 6px}
 .hero-board{margin:26px 0 10px}
 .board-head{
   display:flex;
