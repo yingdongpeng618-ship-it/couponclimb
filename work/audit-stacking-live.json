@@ -1,0 +1,58 @@
+{
+  "url": "https://couponclimb.com/namecheap-coupon-code-stacking/",
+  "canonical": "https://couponclimb.com/namecheap-coupon-code-stacking/",
+  "sitemapUrl": "https://couponclimb.com/sitemap.xml",
+  "sitemapStatus": 200,
+  "sitemapCount": 1,
+  "pass": true,
+  "results": [
+    {
+      "mode": "mobile-light",
+      "status": 200,
+      "title": "Namecheap coupon code stacking: can you use two codes in one order?",
+      "description": "Tested on 2026-12-30 in a signed-in Namecheap cart: once one coupon code is applied the promo-code box disappears from the cart, so a second code has nowhere to go. The field and the $12.28 subtotal only return after the applied code is removed.",
+      "canonical": "https://couponclimb.com/namecheap-coupon-code-stacking/",
+      "h1": [
+        "Namecheap coupon code stacking: can two codes share one order?"
+      ],
+      "images": [],
+      "overflow": false,
+      "tables": 1,
+      "metrics": {
+        "LCP": 816,
+        "CLS": 0,
+        "INP": 0
+      },
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "mode": "desktop-light",
+      "status": 200,
+      "title": "Namecheap coupon code stacking: can you use two codes in one order?",
+      "description": "Tested on 2026-12-30 in a signed-in Namecheap cart: once one coupon code is applied the promo-code box disappears from the cart, so a second code has nowhere to go. The field and the $12.28 subtotal only return after the applied code is removed.",
+      "canonical": "https://couponclimb.com/namecheap-coupon-code-stacking/",
+      "h1": [
+        "Namecheap coupon code stacking: can two codes share one order?"
+      ],
+      "images": [],
+      "overflow": false,
+      "tables": 1,
+      "metrics": {
+        "LCP": 460,
+        "CLS": 0,
+        "INP": 0
+      },
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "color-contrast"
+        ]
+      }
+    }
+  ]
+}

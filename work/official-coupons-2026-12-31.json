@@ -1,0 +1,22 @@
+{
+  "purpose": "Monthly coupon refresh pre-check: read the official Namecheap Monthly Coupons page before any page edit",
+  "url": "https://www.namecheap.com/promos/coupons/",
+  "finalUrl": "https://www.namecheap.com/promos/coupons/",
+  "pageTitle": "Promo Codes and Coupons - Exclusive offers and discounts - Namecheap",
+  "readAtLocal": "2026-12-31 (Asia/Shanghai, run day)",
+  "readMethod": "Built-in Chrome tab (browserId bib). First load served the Cloudflare interstitial titled \"Just a moment...\"; one reload returned the real page. Page text captured with extractContent on the live page, not from cache or a pre-rendered fetch.",
+  "headerValidityVerbatim": "Valid December 1 - December 31, 2026",
+  "codesListed": ["WRAPDOM", "WRAPPE", "WRAPSSL"],
+  "codeBlocksVerbatim": [
+    "Discounted registration and transfer — See details below — WRAPDOM",
+    "Up to 40% OFF All Plans - Professional Business Email — See details below — WRAPPE",
+    "Up to 34% OFF High Assurance SSL - SSL Security — See details below — WRAPSSL"
+  ],
+  "domainPriceRowVerbatim": ".COM | $11.88 + $0.20 ICANN fee | $12.08 + $0.20 ICANN fee (registration | transfer)",
+  "disclaimerVerbatim": "Promotional price applies to first-year registrations and transfers only and is not applicable for premium or aftermarket domains.",
+  "outcome": "STOP per I-Lang MODULE{STOP}: header validity is still December 1 - December 31, 2026 on the run day, so the month has not rolled over yet. No cart test was run and no page text was written.",
+  "notes": [
+    "Screenshot capture timed out twice in this session; the page text above is the retained evidence.",
+    "No cached or pre-rendered copy was used at any point."
+  ]
+}
