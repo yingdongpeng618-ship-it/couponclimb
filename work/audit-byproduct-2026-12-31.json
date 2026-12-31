@@ -19,9 +19,9 @@
       "overflow": false,
       "tables": 4,
       "metrics": {
-        "LCP": 348,
+        "LCP": 552,
         "CLS": 0,
-        "INP": 8
+        "INP": 0
       },
       "axe": {
         "violations": [],
@@ -43,9 +43,9 @@
       "overflow": false,
       "tables": 4,
       "metrics": {
-        "LCP": 352,
+        "LCP": 344,
         "CLS": 0,
-        "INP": 8
+        "INP": 0
       },
       "axe": {
         "violations": [],
